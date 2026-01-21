@@ -1,0 +1,7 @@
+S3 (Resume Upload)
+        |
+        v
+AWS Lambda
+        |
+        v
+CloudWatch Logs
